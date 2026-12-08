@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/random_task_lair">Telegram</a> ·
+  <a href="https://t.me/randomtask118">Telegram</a> ·
   <a href="mailto:dobrolyubov@proton.me">Email</a> ·
   <a href="https://www.linkedin.com/in/msazanov/">LinkedIn</a>
 </p>
@@ -15,7 +15,7 @@
 
 I build and repair smart homes end-to-end: from the electrical panel and radio network to firmware and Home Assistant automations. Five years at **Z-Wave.Me** (Switzerland), developing Z-Wave devices on Z-Uno and writing Home Assistant add-ons and integrations.
 
-Earlier at **Arlight** I developed a smart-home controller — from U-Boot and Linux to drivers and service architecture.
+In 2025–2026 at **Arlight RUS** I developed a smart-home controller — from U-Boot and Linux to drivers and service architecture.
 
 **What I do**
 
@@ -41,5 +41,5 @@ Earlier at **Arlight** I developed a smart-home controller — from U-Boot and L
 ---
 
 <p align="center">
-  <sub>Remote worldwide · Москва и Московская область · <a href="https://t.me/random_task_lair">@random_task_lair</a></sub>
+  <sub>Remote worldwide · Москва и Московская область · <a href="https://t.me/randomtask118">@randomtask118</a></sub>
 </p>

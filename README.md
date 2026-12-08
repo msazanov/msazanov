@@ -15,6 +15,8 @@
 
 I build and repair smart homes end-to-end: from the electrical panel and radio network to firmware and Home Assistant automations. Five years at **Z-Wave.Me** (Switzerland), developing Z-Wave devices on Z-Uno and writing Home Assistant add-ons and integrations.
 
+Earlier at **Arlight** I developed a smart-home controller — from U-Boot and Linux to drivers and service architecture.
+
 **What I do**
 
 - **Smart home** — Home Assistant, Z-Way / Z-Wave JS, Zigbee2MQTT / ZHA, Matter/Thread, MQTT, Node-RED
